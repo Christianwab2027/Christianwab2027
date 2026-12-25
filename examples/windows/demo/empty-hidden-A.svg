@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="412" viewBox="0 0 890 412">
+  <title>Active window — none</title>
+  <defs><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#455473"/></pattern></defs>
+  <rect width="890" height="412" rx="12" fill="#0a162d"/><rect width="890" height="340" fill="url(#dots)"/>
+  <g font-family="monospace">
+    <text x="445" y="182" text-anchor="middle" fill="#aac0f3" font-size="36">No visible windows</text>
+    <path d="M0 340H890" stroke="#455473" stroke-width="2"/>
+    <text x="48" y="386" font-size="30" fill="#fff3d9">A · minimized</text>
+<text x="468" y="386" font-size="30" fill="#fff3d9">B · closed</text>
+  </g>
+</svg>

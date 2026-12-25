@@ -1,0 +1,6 @@
+{
+  "book": [],
+  "quote": ["book"],
+  "essay": ["quote", "quote", "appendix"],
+  "seminar": ["quote"]
+}

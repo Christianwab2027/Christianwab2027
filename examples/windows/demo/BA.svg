@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="412" viewBox="0 0 890 412">
+  <title>Active window — A</title>
+  <defs><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#455473"/></pattern></defs>
+  <rect width="890" height="412" rx="12" fill="#0a162d"/><rect width="890" height="340" fill="url(#dots)"/>
+  <g font-family="monospace">
+    <g transform="translate(354 109)">
+      <rect width="488" height="203" rx="13" stroke="#91b0ee" fill="#0a162d" stroke-width="3"/>
+      <path fill="#91b0ee" d="M0 13Q0 0 13 0H475Q488 0 488 13V55H0Z"/>
+      <text x="22" y="37" fill="#0a162d" font-size="28" font-weight="bold">B / InsightLRN</text>
+      <circle cx="451" cy="27" r="9" stroke="#0a162d" stroke-width="3" fill="#91b0ee"/>
+      <path d="M24 89H224 M24 124H424 M24 159H306" stroke="#91b0ee" stroke-width="10"/>
+    </g>
+<g transform="translate(48 34)">
+      <rect width="488" height="203" rx="13" stroke="#ff602f" fill="#0a162d" stroke-width="3"/>
+      <path fill="#ff602f" d="M0 13Q0 0 13 0H475Q488 0 488 13V55H0Z"/>
+      <text x="22" y="37" fill="#0a162d" font-size="28" font-weight="bold">A / The Insight</text>
+      <circle cx="451" cy="27" r="9" stroke="#0a162d" stroke-width="3" fill="#0a162d"/>
+      <path d="M24 89H224 M24 124H424 M24 159H306" stroke="#ff602f" stroke-width="10"/>
+    </g>
+    <path d="M0 340H890" stroke="#455473" stroke-width="2"/>
+    <text x="48" y="386" font-size="30" fill="#ff693f">A · active</text>
+<text x="468" y="386" font-size="30" fill="#fff3d9">B · behind</text>
+  </g>
+</svg>
