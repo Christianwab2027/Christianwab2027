@@ -48,3 +48,9 @@ python3 scripts/check.py
 ```
 
 The [workflow](../.github/workflows/check.yml) runs all checks with read-only repository access.
+
+## Project notes
+
+[Insight OS](../work/christian-hansen-os.md) · [SAT Studio](../work/christian-sat-studio.md) · [Nexus](../work/nexus-personal-crm.md) · [Insightus](../work/insightus-calendar.md)
+
+[Insight Create](https://insight-create.vercel.app/) · [Insightus Calendar](https://insightus-calendar.vercel.app/)
